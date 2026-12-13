@@ -18,7 +18,7 @@ export default function BreakdownPanel({ items }: BreakdownPanelProps) {
         onClick={() => setOpen(!open)}
         className="flex w-full items-center justify-between p-4 text-sm font-medium text-foreground hover:bg-secondary/50 transition-colors"
       >
-        <span>📖 Sentence Breakdown</span>
+        <span>Sentence Breakdown</span>
         <ChevronDown className={`h-4 w-4 text-muted-foreground transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
 

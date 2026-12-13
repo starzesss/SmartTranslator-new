@@ -1,9 +1,9 @@
 import { cn } from "@/lib/utils";
 
 const TONES = [
-  { value: "formal" as const, label: "Formal", emoji: "🎓" },
-  { value: "casual" as const, label: "Casual", emoji: "💬" },
-  { value: "genz" as const, label: "Slangs", emoji: "😎" },
+  { value: "formal" as const, label: "Formal"},
+  { value: "casual" as const, label: "Casual"},
+  { value: "genz" as const, label: "Slangs"},
 ];
 
 interface ToneSelectorProps {
@@ -27,7 +27,6 @@ export default function ToneSelector({ value, onChange }: ToneSelectorProps) {
                 : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
             )}
           >
-            <span className="mr-1">{t.emoji}</span>
             {t.label}
           </button>
         ))}
